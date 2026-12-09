@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="constantino.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">MyProfile</h2>
+        <ul class="nav-links"> 
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="home page-section active">
+        <img src="rose.jpg" alt="Profile Photo" class="profile-img">
+        <h1>Rose Ann Constantino</h1>
+        <p class="tagline">Age:20 years old</p>
+        <p>Birthdate: October 4, 2006</p>
+
+    </header>
+
+
+    <section id="about" class="about page-section">
+        <h2>About Me</h2>
+        <p>
+            My name is Rose Ann Constantino.I am a first year college student taking Bachelor of Science in Information Technology at Caviye State University Trece Martires City Campus.
+        </p>
+    </section>
+
+
+    <section id="skills" class="skills page-section">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Graphic Design</li>
+            <li>UI/UX</li>
+        </ul>
+    </section>
+
+
+    <section id="portfolio" class="portfolio page-section">
+        <h2>Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="card">
+                <img src="simbahan.jpg" alt="Project 1">
+                <p>Intramuros</p>
+            </div>
+            <div class="card">
+                <img src="gala.jpg" alt="Project 2">
+                
+                <p>Museum</p>
+            </div>
+            <div class="card">
+                <img src="party.jpg" alt="Project 3">
+                <p>acquaintance party</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact page-section">
+        <h2>Contact Me</h2>
+        
+            <li > contact No:09935179753</li>
+    
+        
+             <li>Email:roseannconstantino406@gmail.com</li>
+        <li><p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/yourprofile</a></p></li>
+    </section>
+
+    <footer>
+        <p>© 2026 Rose Ann Constantino. All rights reserved.</p>
+    </footer>
+
+    <script>
+     const links = document.querySelectorAll('.nav-links a');
+     const sections = document.querySelectorAll('.page-section');
+
+     links.forEach(link => {
+        link.addEventListener('click', function(event) {
+            event.preventDefault();
+
+            const target = this.getAttribute('href');
+
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            document.querySelector(target).classList.add('active');
+        });
+     });
+    </script>
+
+</body>
+</html>
